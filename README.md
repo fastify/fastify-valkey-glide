@@ -13,8 +13,7 @@ Valkey Glide is an open-source Valkey client library. it is one of the official 
 
 | Plugin version | Fastify version |
 | ---------------|-----------------|
-| `>=0.3.x`      | `^6.x`          |
-| `<0.3.x`       | `^5.x`          |
+|      `0.x`     |      `^5.x`     |
 
 For Valkey and Redis DB compatibility look [here](https://github.com/valkey-io/valkey-glide?tab=readme-ov-file#supported-engine-versions)
 
