@@ -18,7 +18,8 @@ npm i @fastify/valkey-glide
 
 | Plugin version | Fastify version |
 | -------------- | --------------- |
-| `0.x`          | `^5.x`          |
+| `>=0.3.x`      | `^6.x`          |
+| `<0.3.x`       | `^5.x`          |
 
 [Valkey GLIDE's supported engine versions](https://github.com/valkey-io/valkey-glide?tab=readme-ov-file#supported-engine-versions)
 determine Valkey and Redis compatibility.
