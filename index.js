@@ -91,7 +91,7 @@ async function setupClient (fastify, client, closeClient, valkeyOptions, closeIn
 }
 
 module.exports = fp(fastifyValkey, {
-  fastify: '6.x',
+  fastify: '5.x',
   name: '@fastify/valkey-glide'
 })
 module.exports.default = fastifyValkey
