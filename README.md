@@ -13,6 +13,7 @@ Valkey Glide is an open-source Valkey client library. it is one of the official 
 
 | Plugin version | Fastify version |
 | ---------------|-----------------|
+|      `2.x`     |      `^6.x`     |
 |      `1.x`     |      `^5.x`     |
 |      `0.x`     |      `^5.x`     |
 
